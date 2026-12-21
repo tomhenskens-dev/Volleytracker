@@ -1,6 +1,6 @@
 {
- "bijgewerkt": "2026-12-07T02:14:59.359Z",
- "gecontroleerd": "2026-12-14T09:20:24.470Z",
+ "bijgewerkt": "2026-12-21T00:10:32.908Z",
+ "gecontroleerd": "2026-12-21T00:10:32.908Z",
  "reeks": "Promo 4 Dames D",
  "code": "LDP4-D",
  "provincie": "Limburg",
@@ -33,33 +33,46 @@
    "forfaits": 0
   },
   {
-   "pos": "3a",
-   "ploeg": "Tamera Lummen D",
-   "ptn": 15,
-   "wed": 7,
-   "gew30": 4,
+   "pos": "3",
+   "ploeg": "Roveka Stevoort C",
+   "ptn": 18,
+   "wed": 9,
+   "gew30": 5,
    "gew32": 1,
-   "verl30": 1,
+   "verl30": 2,
    "verl32": 1,
-   "setsW": 18,
-   "setsV": 9,
+   "setsW": 21,
+   "setsV": 12,
    "forfaits": 0
   },
   {
-   "pos": "3b",
-   "ploeg": "Roveka Stevoort C",
+   "pos": "4",
+   "ploeg": "Tamera Lummen D",
    "ptn": 15,
    "wed": 8,
    "gew30": 4,
    "gew32": 1,
    "verl30": 2,
    "verl32": 1,
-   "setsW": 18,
+   "setsW": 19,
    "setsV": 12,
    "forfaits": 0
   },
   {
    "pos": "5",
+   "ploeg": "Fit V.B.C. Ham A",
+   "ptn": 13,
+   "wed": 10,
+   "gew30": 4,
+   "gew32": 0,
+   "verl30": 5,
+   "verl32": 1,
+   "setsW": 15,
+   "setsV": 20,
+   "forfaits": 0
+  },
+  {
+   "pos": "6",
    "ploeg": "Kovok Kortessem C",
    "ptn": 11,
    "wed": 8,
@@ -69,19 +82,6 @@
    "verl32": 1,
    "setsW": 16,
    "setsV": 16,
-   "forfaits": 0
-  },
-  {
-   "pos": "6",
-   "ploeg": "Fit V.B.C. Ham A",
-   "ptn": 10,
-   "wed": 9,
-   "gew30": 3,
-   "gew32": 0,
-   "verl30": 5,
-   "verl32": 1,
-   "setsW": 12,
-   "setsV": 19,
    "forfaits": 0
   },
   {
@@ -101,13 +101,13 @@
    "pos": "8",
    "ploeg": "KVC Lensonline Genk E",
    "ptn": 7,
-   "wed": 8,
+   "wed": 9,
    "gew30": 2,
    "gew32": 0,
-   "verl30": 5,
+   "verl30": 6,
    "verl32": 1,
    "setsW": 11,
-   "setsV": 19,
+   "setsV": 22,
    "forfaits": 0
   },
   {
@@ -871,10 +871,14 @@
    "thuis": "Roveka Stevoort C",
    "uit": "KVC Lensonline Genk E",
    "sporthal": "Spalbeek, Sporthal Spalbeek",
-   "thuisSets": null,
-   "uitSets": null,
+   "thuisSets": 3,
+   "uitSets": 0,
    "uitslagTekst": null,
-   "sets": []
+   "sets": [
+    "25/10",
+    "25/11",
+    "25/19"
+   ]
   },
   {
    "nr": "LDP4-D-0042",
@@ -884,10 +888,15 @@
    "thuis": "Fit V.B.C. Ham A",
    "uit": "Tamera Lummen D",
    "sporthal": "Kwaadmechelen, Sporthal t Vlietje",
-   "thuisSets": null,
-   "uitSets": null,
+   "thuisSets": 3,
+   "uitSets": 1,
    "uitslagTekst": null,
-   "sets": []
+   "sets": [
+    "25/14",
+    "25/10",
+    "14/25",
+    "25/22"
+   ]
   },
   {
    "nr": "LDP4-D-0037",
@@ -929,19 +938,6 @@
    "sets": []
   },
   {
-   "nr": "LDP4-D-0065",
-   "dag": "Zo",
-   "datum": "2027-01-10",
-   "uur": "16:30",
-   "thuis": "Roveka Stevoort C",
-   "uit": "Kivola Riemst D",
-   "sporthal": "Spalbeek, Sporthal Spalbeek",
-   "thuisSets": null,
-   "uitSets": null,
-   "uitslagTekst": null,
-   "sets": []
-  },
-  {
    "nr": "LDP4-D-0074",
    "dag": "Zo",
    "datum": "2027-01-10",
@@ -949,6 +945,19 @@
    "thuis": "Dievoc Diepenbeek E",
    "uit": "Stalvoc Allimex Beverlo F",
    "sporthal": "Diepenbeek, Sporthal Demerstrand (nieuwe hal)",
+   "thuisSets": null,
+   "uitSets": null,
+   "uitslagTekst": null,
+   "sets": []
+  },
+  {
+   "nr": "LDP4-D-0065",
+   "dag": "Zo",
+   "datum": "2027-01-10",
+   "uur": "16:30",
+   "thuis": "Roveka Stevoort C",
+   "uit": "Kivola Riemst D",
+   "sporthal": "Spalbeek, Sporthal Spalbeek",
    "thuisSets": null,
    "uitSets": null,
    "uitslagTekst": null,
